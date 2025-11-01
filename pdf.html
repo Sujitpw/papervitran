@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>All Papers | Papervitran</title>
+  <link rel="stylesheet" href="pdf.css">
+</head>
+<body>
+  <section class="resources">
+    <div class="search-bar">
+      <input type="text" id="searchInput" placeholder="Search by subject, branch, or semester...">
+    </div>
+
+    <div class="pdf-grid" id="pdfGrid">
+      <div class="pdf-card">
+        <img src="images/pdf.png" alt="PDF Icon">
+        <div class="pdf-info">
+          <h3>Demo</h3>
+          <p>End Sem 2025 | BIT Sindri</p>
+            <button>View PDF</button>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <script>
+    const searchInput = document.getElementById("searchInput");
+    const cards = document.querySelectorAll(".pdf-card");
+
+    searchInput.addEventListener("keyup", function() {
+      const query = this.value.toLowerCase();
+      cards.forEach(card => {
+        const text = card.textContent.toLowerCase();
+        card.style.display = text.includes(query) ? "block" : "none";
+      });
+    });
+  </script>
+</body>
+</html>

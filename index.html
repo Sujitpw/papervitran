@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dark Mode Demo</title>
+  <link rel="stylesheet" href="index.css">
+  <link rel="stylesheet" 
+href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+  <style>
+    /* Dark mode styles */
+    @media (prefers-color-scheme: dark) {
+      body {
+        background-color: #121212; 
+        color: #ffffff; 
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="right-logo">
+      <img class="papervitran_logo" src="images/papervitran_logo.png" alt="Papervitran Logo">
+    </div>
+    <div class="divider"></div>
+    <div class="email">
+     <a href="#">
+      <span class="material-symbols-outlined mail">mail</span>
+     </a>
+     <div class="contact-text">
+      <h4>Email</h4>
+      <p>contact@papervitran.com</p>
+     </div>
+    </div>
+  </header>
+  <div class="header-glow"></div>
+  <main>
+    <section class="hero">
+      <img id="poster" src="images/poster1.jpg" alt="Poster">
+      <div class="hero-fade"></div>
+      <div class="hero-overlay">
+    <h1>Welcome to <span>Papervitran</span></h1>
+    <p>All BIT Sindri question papers, neatly arranged for your success</p>
+  </div>
+      <img id="poster" src="images/poster1.jpg" alt="Poster">
+    </section>
+    <div class="scroll-down">
+    <span class="material-symbols-outlined">keyboard_arrow_down</span>
+  </div>
+    <section class="resources">
+  <h2>Explore Resources</h2>
+  <div class="resource-grid">
+    <div class="resource-card">
+      <img src="images/pyqs-poster.jpg" alt="PYQs Poster">
+      <div class="resource-info">
+        <h3>Previous Year Papers</h3>
+        <p>Access semester-wise previous year question papers to practice and score better in exams.</p>
+        <a href="dropdown.html">
+          <button>View PYQs</button>
+        </a>
+      </div>
+    </div>
+     <div class="resource-card">
+      <img src="images/notes-poster.jpg" alt="Notes Poster">
+      <div class="resource-info">
+        <h3>Notes</h3>
+        <p>Well-structured and concise handwritten notes for all subjects to help you prepare effectively.</p>
+        <button>View Notes</button>
+      </div>
+    </div>
+  </div>
+</section>
+  </main>
+  <footer>
+    <section class="about">
+  <div class="about-content">
+    <h2>About Papervitran</h2>
+    <p>
+      Papervitran is a student-driven platform built to simplify academic preparation for BIT Sindri students.
+      We bring all semester-wise question papers, handwritten notes, and resources together — making your exam prep faster and smarter.
+    </p>
+
+    <p>
+      Our vision is to create a one-stop hub for every BITian where learning is accessible, organized, and efficient.
+      Whether you’re gearing up for your mid-semester or final exams, Papervitran ensures you stay ahead with the right study material.
+    </p>
+
+    <div class="about-highlight">
+      <h4>📚 Empowering Students, Simplifying Learning</h4>
+      <p>We aim to make education digital, smart, and accessible for every student of BIT Sindri.</p>
+    </div>
+
+    <div class="about-buttons">
+      <a href="mailto:thesujit9155@gmail.com" class="btn contact-btn">Contact Us</a>
+      <a href="feedback.html" class="btn feedback-btn">Give Feedback</a>
+    </div>
+  </div>
+</section>
+  </footer>
+  <script>
+    const posters = [
+      "images/poster1.png",
+      "images/poster2.jpg",
+      "images/poster3.jpg"
+    ];
+    let index = 0;
+    const poster = document.getElementById("poster");
+    function changePoster() {
+      index = (index + 1) % posters.length;
+      poster.style.opacity = 0;
+      setTimeout(() => {
+        poster.src = posters[index];
+        poster.style.opacity = 1;
+      }, 400);
+    }
+    setInterval(changePoster, 4000);
+  </script>
+  <script>
+  document.querySelector('.scroll-down span').addEventListener('click', () => {
+    window.scrollBy({
+      top: window.innerHeight / 1.2,
+      behavior: 'smooth'
+    });
+  });
+</script>
+</body>
+</html>

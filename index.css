@@ -1,0 +1,318 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: #121212;
+  color: #ffffff;
+}
+
+/* ---------- HEADER ---------- */
+header {
+  display: flex; 
+  align-items: center;
+  justify-content: center;
+  height: 94px;
+  border-bottom: 1px solid #1e1f23;
+  background-color: transparent;
+  gap: 90px;
+  box-shadow: 0 2px 15px rgba(0,0,0,0.4);
+}
+
+.right-logo img {
+  width: 180px;
+  height: auto;
+  object-fit: contain;
+}
+
+.divider {
+  width: 1px;              
+  height: 40px;             
+  background-color: #696868; 
+  margin: 0 25px;           
+}
+
+.email {
+  display: flex;
+  align-items: center; 
+  gap: 10px;
+  color: #ffffff;
+}
+
+.material-symbols-outlined.mail {
+  color: #ffffff;
+  font-size: 28px;
+  cursor: pointer;
+  padding: 6px;
+}
+
+.contact-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 2;
+}
+
+.contact-text h4 {
+  font-size: 13px;
+  color: #a8a8a8;
+  margin: 0;
+}
+
+.contact-text p {
+  font-size: 15px;
+  color: #ffffff;
+  margin: 0;
+}
+
+/* ---------- GLOW LINE ---------- */
+.header-glow {
+  height: 6px;
+  width: 100%;
+  background: linear-gradient(90deg, #00bcd4, #8e24aa, #ff4081);
+  background-size: 300% 100%;
+  animation: glowing 6s linear infinite;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.6);
+}
+
+@keyframes glowing {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 100% 50%; }
+}
+
+/* ---------- HERO SECTION ---------- */
+.hero {
+  width: 85%;
+  height: 540px;
+  margin: 35px auto;
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(255,255,255,0.1);
+}
+
+.hero img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: opacity 1s ease-in-out;
+}
+
+/* New dark fade overlay */
+.hero-fade {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(0,0,0,0.25), rgba(10,10,10,0.9));
+  z-index: 1;
+}
+
+/* Overlay text */
+.hero-overlay {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  z-index: 2;
+}
+
+.hero-overlay h1 {
+  font-size: 42px;
+  font-weight: 700;
+  margin: 0;
+  background: linear-gradient(90deg, #ff8a00, #ff2e63, #009ffd);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: hueShift 8s infinite linear;
+  letter-spacing: 1px;
+  text-shadow: 0 0 15px rgba(255, 255, 255, 0.2);
+}
+
+.hero-overlay h1 span {
+  color: #ffffff;
+  -webkit-text-fill-color: #fff;
+  text-shadow: 0 0 15px rgba(255,255,255,0.6);
+}
+
+.hero-overlay p {
+  font-size: 18px;
+  font-weight: 400;
+  margin-top: 10px;
+  color: #e0e0e0;
+  text-shadow: 0 0 12px rgba(255, 255, 255, 0.2),
+               0 0 22px rgba(0, 229, 255, 0.3);
+}
+
+/* Gradient shift for h1 */
+@keyframes hueShift {
+  0% { filter: hue-rotate(0deg); }
+  100% { filter: hue-rotate(360deg); }
+}
+.resources {
+  text-align: center;
+  padding: 60px 0;
+  color: #fff;
+  background: #121212;
+}
+
+.resources h2 {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 40px;
+  background: linear-gradient(90deg, #ff4b2b, #ff416c);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.resource-grid {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.resource-card {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 16px;
+  width: 340px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.resource-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 6px 20px rgba(255, 65, 108, 0.4);
+}
+
+.resource-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.resource-info {
+  padding: 20px;
+}
+
+.resource-info h3 {
+  font-size: 22px;
+  margin-bottom: 10px;
+  color: #00e5ff;
+}
+
+.resource-info p {
+  font-size: 15px;
+  color: #ccc;
+  margin-bottom: 20px;
+}
+
+.resource-info button {
+  background: linear-gradient(90deg, #00e5ff, #7c4dff);
+  color: white;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.resource-info button:hover {
+  background: linear-gradient(90deg, #7c4dff, #ff4081);
+}
+/* ---------- SCROLL DOWN ARROW ---------- */
+.scroll-down {
+  display: flex;
+  justify-content: center;
+  margin-top: -10px;  /* thoda hero section ke paas */
+  animation: fadeIn 2s ease-in-out;
+}
+
+.scroll-down span {
+  font-size: 45px;
+  color: #00e5ff;
+  cursor: pointer;
+  animation: bounce 1.8s infinite;
+  transition: color 0.3s ease;
+}
+
+.scroll-down span:hover {
+  color: #ff2e63;
+}
+
+/* Bounce effect */
+@keyframes bounce {
+  0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+  40% { transform: translateY(10px); }
+  60% { transform: translateY(5px); }
+}
+
+/* Smooth fade-in */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+/* ---------- SCROLL ANIMATION ---------- */
+.about {
+  background: linear-gradient(180deg, #141414, #0e0e0e);
+  color: #fff;
+  padding: 100px 10%;
+  text-align: center;
+  border-top: 1px solid rgba(255,255,255,0.1);
+  box-shadow: 0 -2px 15px rgba(255, 255, 255, 0.05);
+}
+
+.about h2 {
+  font-size: 36px;
+  margin-bottom: 25px;
+  background: linear-gradient(90deg, #00e5ff, #7c4dff, #ff4081);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.about p {
+  font-size: 17px;
+  color: #ccc;
+  line-height: 1.8;
+  margin-bottom: 25px;
+  max-width: 850px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.about-highlight {
+  margin-top: 40px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+  padding: 25px;
+  display: inline-block;
+  box-shadow: 0 0 15px rgba(0, 229, 255, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.about-highlight:hover {
+  transform: scale(1.03);
+  box-shadow: 0 0 25px rgba(0, 229, 255, 0.25);
+}
+
+.about-buttons {
+  margin-top: 40px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.about-buttons .btn {
+  background: linear-gradient(90deg, #00e5ff, #7c4dff);
+  color: white;
+  padding: 10px 25px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 10px rgba(124, 77, 255, 0.3);
+}
+
+.about-buttons .btn:hover {
+  background: linear-gradient(90deg, #7c4dff, #ff4081);
+  box-shadow: 0 0 20px rgba(255, 64, 129, 0.5);
+}
+
